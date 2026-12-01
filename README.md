@@ -10,5 +10,5 @@ Ouvrez ensuite http://app-name:808X dans votre navigateur.
 
 ## Binôme
 
-- Élève 1 : Nolan Richomme
+- Élève 1 : Nolan Richome
 - Élève 2 : Sebastian Spac
